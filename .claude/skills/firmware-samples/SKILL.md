@@ -47,7 +47,7 @@ have one path per line.
 6. **Pick:** `samples.py pick ROOT/candidates.txt`. It copies the files to
    `~/UEFITool-corpus/downloads/projects-picked/` as `<project>-<issue>-<file>`, and records where each came
    from in `meta/projects-picked-sources.json`.
-   - A new project tag needs an entry in `PROJECTS` in `~/ClaudeDocs/corpus-tools/curate.py`.
+   - A new project tag needs an entry in `PROJECTS` in `scripts/curate.py`.
    - Save its issue list as `meta/projects/<tag>.json` (`samples.py issues`), so records carry issue titles.
 7. **Curate:** `samples.py curate`. It rebuilds the manifest and `images/`, then checks every old name still
    holds the same file; otherwise it restores `images/` and stops. Then it records baselines for the new
